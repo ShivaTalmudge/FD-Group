@@ -1,0 +1,30 @@
+User-agent: *
+Allow: /
+
+# Block server-side configuration & utility files
+Disallow: /config.php
+Disallow: /test-googlebot.php
+Disallow: /contact-form.php
+Disallow: /scratch/
+
+# Block PHPMailer library directories (not user-facing)
+Disallow: /PHPMailer/
+Disallow: /fifo-industries/PHPMailer/
+Disallow: /3d-polymer/PHPMailer/
+Disallow: /fifo-engineering/PHPMailer/
+
+# Block empty/unused directories
+Disallow: /fifo-live/
+
+# Allow all key content sections
+Allow: /fifo-industries/
+Allow: /3d-polymer/
+Allow: /fifo-engineering/
+Allow: /css/
+Allow: /js/
+Allow: /img/
+Allow: /landing-page-img/
+Allow: /fontawesome/
+
+# Sitemap
+Sitemap: https://fdgroup.co.in/sitemap.xml
